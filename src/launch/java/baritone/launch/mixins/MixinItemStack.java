@@ -18,6 +18,7 @@
 package baritone.launch.mixins;
 
 import baritone.api.utils.accessor.IItemStack;
+import net.minecraft.core.Holder;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Final;
@@ -33,7 +34,7 @@ public abstract class MixinItemStack implements IItemStack {
 
     @Shadow
     @Final
-    private Item item;
+    private Holder<Item> item;
 
     @Unique
     private int baritoneHash;
